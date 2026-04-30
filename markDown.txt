@@ -1,0 +1,24 @@
+markDown
+
+"This is good news Mark. We can finally be what we were meant to be."
+
+I'm done with markDown, I'm tired of the inconsistencies and the pains of
+markDown READMEs in the CLI, so I'm moving to raw text. Along with that, I
+think I'll be moving away from posting on GitHub, but that decision is still
+being considered. If any new projects are posted, their documentation will be
+in raw text.
+
+"Are you sure?"
+
+I don't really give a shit about GitHub's downtime, all I need it as is a
+remote host for my shitass code, and all the AI slop? Fuck AI, but it doesn't
+really affect me. And for other Git hosts? Ehhh, I've only looked at GitLab
+and I think I need to self-host that, and I don't feel like hosting something
+that resource heavy.
+
+"What will you have after 500 years?"
+
+The future? I dunno more shit in Python, I'll move to C when someone forces
+me to. Hopefully that someone will be me...
+
+2026-04-30
